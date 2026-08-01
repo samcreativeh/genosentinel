@@ -1,0 +1,40 @@
+{
+  "organism": "Klebsiella pneumoniae",
+  "last_sync": "2026-08-01T06:00:00Z",
+  "stats": {
+    "isolates_tracked": 1284,
+    "new_this_week": 37,
+    "genes_monitored": 9,
+    "regions": 6
+  },
+  "briefing": "37 new isolates were added this week, 4 more than the prior week. blaNDM-1 accounted for the largest share of new resistance calls, concentrated in isolates from the Lagos and Mumbai clusters. One isolate carries both blaKPC and mcr-1 together, a combination not previously seen in this dataset, and is worth a closer look. No new AMR gene families were detected.",
+  "genes": [
+    { "name": "blaNDM-1", "count": 14, "alert": true },
+    { "name": "blaKPC", "count": 11, "alert": true },
+    { "name": "blaOXA-48", "count": 8, "alert": false },
+    { "name": "mcr-1", "count": 5, "alert": true },
+    { "name": "vanA", "count": 4, "alert": false },
+    { "name": "mecA", "count": 3, "alert": false },
+    { "name": "blaCTX-M", "count": 9, "alert": false },
+    { "name": "tetA", "count": 6, "alert": false },
+    { "name": "aac(6')-Ib", "count": 4, "alert": false }
+  ],
+  "regions": [
+    { "name": "Lagos, NG", "isolates": 9, "top_gene": "blaNDM-1" },
+    { "name": "Mumbai, IN", "isolates": 8, "top_gene": "blaNDM-1" },
+    { "name": "São Paulo, BR", "isolates": 6, "top_gene": "blaKPC" },
+    { "name": "Nairobi, KE", "isolates": 5, "top_gene": "blaOXA-48" },
+    { "name": "Manila, PH", "isolates": 5, "top_gene": "mcr-1" },
+    { "name": "Cairo, EG", "isolates": 4, "top_gene": "blaCTX-M" }
+  ],
+  "isolates": [
+    { "id": "SAMN41837201", "date": "2026-07-31", "region": "Lagos, NG", "genes": ["blaNDM-1", "tetA"] },
+    { "id": "SAMN41837188", "date": "2026-07-31", "region": "Mumbai, IN", "genes": ["blaKPC", "mcr-1"] },
+    { "id": "SAMN41837165", "date": "2026-07-30", "region": "São Paulo, BR", "genes": ["blaKPC"] },
+    { "id": "SAMN41837142", "date": "2026-07-30", "region": "Manila, PH", "genes": ["mcr-1", "blaCTX-M"] },
+    { "id": "SAMN41837119", "date": "2026-07-29", "region": "Nairobi, KE", "genes": ["blaOXA-48"] },
+    { "id": "SAMN41837097", "date": "2026-07-29", "region": "Cairo, EG", "genes": ["blaCTX-M", "aac(6')-Ib"] },
+    { "id": "SAMN41837074", "date": "2026-07-28", "region": "Lagos, NG", "genes": ["blaNDM-1"] },
+    { "id": "SAMN41837051", "date": "2026-07-28", "region": "Mumbai, IN", "genes": ["vanA"] }
+  ]
+}

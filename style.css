@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --ink: #241D14;
+  --agar: #E7C767;
+  --agar-deep: #C9A227;
+  --violet: #5B3A6E;
+  --violet-deep: #3D2649;
+  --olive: #6E7B3E;
+  --coral: #C24B32;
+  --parchment: #F7EFD8;
+  --card: #FFFDF6;
+  --border: #DDD0AE;
+  --text-secondary: #6B5F45;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--parchment);
+  color: var(--ink);
+  font-family: 'IBM Plex Sans', sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: 'Fraunces', serif; font-weight: 500; margin: 0; }
+.mono { font-family: 'IBM Plex Mono', monospace; }
+
+a { color: var(--violet); }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+/* Header */
+header {
+  border-bottom: 1.5px solid var(--border);
+  padding: 20px 0;
+}
+.header-row { display: flex; align-items: center; gap: 14px; }
+.header-row img { width: 44px; height: 44px; }
+.brand h1 { font-size: 22px; letter-spacing: -0.01em; }
+.brand p { margin: 2px 0 0; font-size: 13px; color: var(--text-secondary); }
+
+/* Demo banner */
+.banner {
+  background: var(--violet);
+  color: #F2EAF6;
+  font-size: 13px;
+  padding: 8px 0;
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 48px 0 36px;
+  border-bottom: 1.5px solid var(--border);
+}
+.hero-plate { flex-shrink: 0; }
+.hero h2 { font-size: 30px; line-height: 1.25; max-width: 480px; }
+.hero p { color: var(--text-secondary); max-width: 440px; margin-top: 10px; font-size: 15px; }
+.hero .stat { margin-top: 18px; }
+.hero .stat .num { font-family: 'Fraunces', serif; font-size: 34px; color: var(--coral); }
+.hero .stat .label { font-size: 13px; color: var(--text-secondary); }
+
+/* Stat cards */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  padding: 28px 0;
+}
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.stat-card .n { font-family: 'Fraunces', serif; font-size: 24px; }
+.stat-card .l { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+
+/* Sections */
+section.block { padding: 24px 0; border-top: 1.5px solid var(--border); }
+section.block h3 { font-size: 18px; margin-bottom: 4px; }
+.block-sub { font-size: 13px; color: var(--text-secondary); margin-bottom: 18px; }
+
+/* Briefing card */
+.briefing {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--violet);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 20px 22px;
+}
+.briefing .tag {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--violet-deep);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.briefing p { margin: 10px 0 0; font-size: 14.5px; }
+
+/* Gene bars */
+.gene-row { display: grid; grid-template-columns: 120px 1fr 44px; align-items: center; gap: 12px; margin-bottom: 10px; }
+.gene-row .name { font-size: 13px; }
+.gene-row .track { background: var(--border); border-radius: 6px; height: 10px; overflow: hidden; }
+.gene-row .fill { height: 100%; background: var(--olive); }
+.gene-row.alert .fill { background: var(--coral); }
+.gene-row .count { font-size: 12px; text-align: right; color: var(--text-secondary); }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-secondary); border-bottom: 1.5px solid var(--border); padding: 8px 10px; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--border); }
+tr:last-child td { border-bottom: none; }
+td.genes { font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
+.pill { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 11px; background: #EFE6C9; color: var(--ink); margin: 1px 2px 1px 0; }
+.pill.res { background: #F3DAD1; color: var(--coral); }
+
+footer {
+  border-top: 1.5px solid var(--border);
+  padding: 24px 0 40px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+footer a { color: var(--violet-deep); }
+
+@media (max-width: 640px) {
+  .hero { flex-direction: column; text-align: center; gap: 20px; }
+  .hero p { max-width: 100%; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .gene-row { grid-template-columns: 90px 1fr 36px; }
+}

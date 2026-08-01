@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="56" fill="#F7EFD8" stroke="#241D14" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="14" fill="#E7C767" stroke="#241D14" stroke-width="2"/>
+  <circle cx="60" cy="60" r="6" fill="none" stroke="#241D14" stroke-width="1.2"/>
+  <g fill="#6E7B3E">
+    <circle cx="60" cy="30" r="2.6"/>
+    <circle cx="42" cy="36" r="2.2"/>
+    <circle cx="80" cy="37" r="2.4"/>
+    <circle cx="30" cy="52" r="2.3"/>
+    <circle cx="92" cy="54" r="2.1"/>
+    <circle cx="26" cy="72" r="2.5"/>
+    <circle cx="95" cy="74" r="2.3"/>
+    <circle cx="36" cy="90" r="2.2"/>
+    <circle cx="84" cy="88" r="2.4"/>
+    <circle cx="60" cy="96" r="2.6"/>
+    <circle cx="50" cy="26" r="1.8"/>
+    <circle cx="70" cy="27" r="1.9"/>
+    <circle cx="22" cy="62" r="1.8"/>
+    <circle cx="99" cy="63" r="1.9"/>
+    <circle cx="45" cy="95" r="1.8"/>
+    <circle cx="76" cy="94" r="1.9"/>
+  </g>
+  <g fill="#C24B32" opacity="0.9">
+    <circle cx="60" cy="82" r="2.4"/>
+    <circle cx="70" cy="79" r="2.1"/>
+    <circle cx="50" cy="79" r="2.1"/>
+  </g>
+</svg>
